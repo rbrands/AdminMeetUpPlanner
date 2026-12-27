@@ -1,6 +1,6 @@
 # Admin for MeetUpPlanner
 
-Starting from [template](https://github.com/staticwebdev/blazor-starter/generate) for [Blazor WebAssembly](https://docs.microsoft.com/aspnet/core/blazor/?view=aspnetcore-3.1#blazor-webassembly) client application, a C# [Azure Functions](https://docs.microsoft.com/azure/azure-functions/functions-overview) and a C# class library with shared code hosted as Azure Static Web App
+Starting from [template](https://github.com/staticwebdev/blazor-starter/generate) for [Blazor WebAssembly](https://docs.microsoft.com/aspnet/core/blazor/?view=aspnetcore-3.1#blazor-webassembly) client application, a C# [Azure Functions](https://docs.microsoft.com/azure/azure-functions/functions-overview) and a C# class library with shared code hosted as Azure Static Web App. The solution targets .NET 10, and its Functions API uses the isolated worker model.
 
 ## Getting Started
 
